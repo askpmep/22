@@ -1,0 +1,809 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', 'Roboto', 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    background-image: url('images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.header__top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1285px;
+    min-height: 53px;
+    margin: auto auto;
+    padding: 0 15px;
+}
+
+
+.header__socials-list {
+    display: flex;
+    gap: 12px;
+    list-style: none;
+}
+
+
+.header__socials-link {
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.header__socials-link:hover {
+    transform: translateY(-2px);
+}
+
+
+.header__socials-img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.header__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    padding: 10px 24px;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 18px;
+    letter-spacing: 0.05em;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.header__btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    color: #ffffff;
+}
+
+.header__title {
+    font-size: 64px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-top: 10vh;
+    line-height: 1.5;
+}
+
+.header__title span {
+    font-weight: 800;
+
+}
+
+.header__download {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+}
+
+.header__badge {
+    position: absolute;
+    background-color: #29D3D1;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 14px;
+    white-space: nowrap;
+    top: 260px;
+    left: 475px;
+}
+
+.header__badge::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 0px;
+    border-width: 12px 12px 0 0;
+    border-style: solid;
+    border-color: #22bab8 transparent transparent transparent;
+}
+
+
+.header__phone {
+    display: block;
+    margin-top: 70px;
+    margin-right: 250px;
+    max-width: 340px;
+}
+
+.header__download-text {
+    font-size: 14px;
+    text-transform: lowercase;
+    margin-bottom: 10px;
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+.header__download-text::before,
+.header__download-text::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 32%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.header__download-text::before {
+    left: 0;
+}
+
+.header__download-text::after {
+    right: 0;
+}
+
+.header__apps {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.header__app-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.header__text-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 520px;
+    margin-left: 250px;
+    margin-top: 150px;
+}
+
+.header__scroll-down {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%, 225%);
+    z-index: 100;
+
+    background-color: #29D3D1;
+    padding: 14px 45px;
+    border-radius: 15px;
+    text-decoration: none;
+
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+
+    box-shadow: 0 4px 15px rgba(0, 210, 196, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.header__scroll-down:hover {
+    background-color: #00bdae;
+}
+
+.header__scroll-icon {
+    display: block;
+}
+
+.header__scroll-icon path {
+    stroke: #ffffff;
+}
+
+.next-section {
+    min-height: 100vh;
+    background-color: #ffffff;
+    padding: 120px 20px;
+    color: #000000;
+    text-align: center;
+}
+
+.advantages__content {
+    display: flex;
+    margin: 100px auto;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 1290px;
+    text-align: center;
+    gap: 30px;
+}
+
+.advantages__card {
+    max-width: 300px;
+}
+
+.advantages__icon {
+    height: 90px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+.advantages__photo {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* Базовое обнуление для шрифтов всей страницы */
+
+/* Главный контейнер секции (бирюзовая полоса) */
+.features {
+    background-color: #29D3D1;
+    width: 100%;
+    position: relative;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.features__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-left: 40px;
+}
+
+
+.features__phone {
+    width: 290px;
+    flex-shrink: 0;
+    position: relative;
+    margin-top: -60px;
+    margin-bottom: -40px;
+    z-index: 10;
+}
+
+.features__phone-case {
+    width: 100%;
+    display: block;
+    position: relative;
+    z-index: 1 !important;
+}
+
+/* Скриншот внутри телефона */
+.features__phone-screen {
+    position: absolute;
+    top: 10%;
+    /* Отступ сверху до начала экрана */
+    left: 6%;
+    /* Отступ слева до начала экрана */
+    width: 87.5%;
+    /* Ширина самого экрана внутри рамки */
+    height: 76.5%;
+    /* Высота самого экрана внутри рамки */
+
+    object-fit: cover;
+    /* Картинка заполнит экран без искажений */
+    /* Скругление углов, если у телефона закругленный экран */
+    z-index: 2 !important;
+    /* Картинка лежит под корпусом */
+}
+
+
+/* --- ПРАВАЯ КОНТЕНТНАЯ ЧАСТЬ --- */
+.features__content {
+    flex: 1;
+    /* Сдвигаем контент вправо от телефона, оставляя место для скрытой вкладки "Избранное" */
+    padding-left: 40px;
+    padding-top: 80px;
+    /* Внутренние отступы самой полосы */
+    padding-bottom: 80px;
+    overflow: hidden;
+    /* Чтобы вкладка "Избранное" аккуратно срезалась слева */
+}
+
+/* Контейнер для вкладок */
+.features__tabs {
+    display: flex;
+    align-items: flex-end;
+    /* Сдвигаем влево, чтобы край первой вкладки ушел за границу, как в Figma */
+    margin-left: -160px;
+    margin-bottom: 40px;
+}
+
+/* Общие стили для кнопок-вкладок */
+.features__tab {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 24px;
+    /* Уменьшили размер, в макете они аккуратнее */
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0 0 12px 0;
+    /* Отступ до линии подчеркивания */
+    margin-right: 40px;
+    /* Строгий фиксированный отступ между табами */
+    opacity: 0.4;
+    /* Неактивные вкладки блеклые */
+    cursor: pointer;
+    white-space: nowrap;
+    /* Запрещаем перенос слов */
+    transition: opacity 0.3s ease;
+    border-bottom: 4px solid transparent;
+    /* Заготовка под линию */
+}
+
+/* Ховер-эффект */
+.features__tab:hover {
+    opacity: 0.7;
+}
+
+/* Активная вкладка (ПРОФИЛЬ АКЦИИ) */
+.features__tab_active {
+    opacity: 1;
+    border-bottom: 4px solid #ffffff;
+    /* Белая линия строго под активным словом */
+}
+
+/* --- БЛОК ОПИСАНИЯ --- */
+.features__description {
+    max-width: 580px;
+    /* Ограничиваем ширину текста, как в макете */
+}
+
+.features__description p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+    /* Отступ между абзацами */
+    opacity: 0.9;
+}
+
+.features__description p:last-child {
+    margin-bottom: 0;
+}
+
+/* --- СЕКЦИЯ НАШИ АКЦИИ --- */
+.stats {
+    background-color: #ededec;
+    /* Серый фон теперь идет на всю ширину и высоту этого блока */
+    width: 100%;
+    box-sizing: border-box;
+
+    /* Верхний padding создает БЕЛЫЙ просвет между бирюзовым блоком и серым фоном. */
+    /* Он нужен, чтобы телефон из бирюзового блока падал на БЕЛЫЙ фон, а не на серый. */
+    padding-top: 100px;
+
+    /* Нижний padding создает белый просвет до следующего блока страницы */
+    padding-bottom: 100px;
+
+    /* Магия: красим верхнюю и нижнюю части секции в белый цвет с помощью линейного градиента */
+    background-image:
+        linear-gradient(#ffffff, #ffffff),
+        /* Верхняя белая плашка */
+        linear-gradient(#ffffff, #ffffff);
+    /* Нижняя белая плашка */
+    background-repeat: no-repeat;
+
+    /* Размеры белых подложек: сверху 140px белого фона, снизу 140px белого фона */
+    background-size: 100% 140px, 100% 140px;
+
+    /* Позиционируем белые плашки: одна строго вверху секции, вторая строго внизу */
+    background-position: top, bottom;
+}
+
+/* Контейнер для текста и телефонов (он находится строго внутри серой зоны) */
+.stats__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+.stats__text-block {
+    max-width: 480px;
+}
+
+.stats__title {
+    color: #111111;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0 0 25px 0;
+    letter-spacing: 0.5px;
+}
+
+.stats__description {
+    color: #111111;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 400;
+}
+
+
+.stats__images {
+    position: relative;
+    width: 500px;
+    height: 340px;
+    flex-shrink: 0;
+}
+
+.stats__img {
+    position: absolute;
+    display: block;
+    height: auto;
+}
+
+
+.stats__img_ios {
+    width: 275px;
+    left: 120px;
+    bottom: -80px;
+    z-index: 5;
+}
+
+
+.stats__img_android {
+    width: 255px;
+    right: 0;
+    bottom: 10px;
+    z-index: 2;
+}
+
+
+.partners {
+    background: #ffffff;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+
+.partners__title {
+    color: #EB645A;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0 0 30px 0;
+    letter-spacing: 1px;
+}
+
+.partners__band {
+    position: relative;
+    background: #EB645A;
+    padding: 45px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.partners__list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    flex-wrap: wrap;
+    max-width: 1290px;
+}
+
+/* fallback для движков без поддержки flex gap */
+.partners__list .partners__logo {
+    margin: 0 27px;
+}
+
+.partners__logo {
+    color: #ffffff;
+    opacity: 0.55;
+    font-size: 26px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+    cursor: pointer;
+    transition: opacity .2s ease;
+}
+
+.partners__logo--serif {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.partners__logo--script {
+    font-style: italic;
+}
+
+.partners__logo:hover,
+.partners__logo--active {
+    opacity: 1;
+}
+
+.partners__arrow {
+    background: rgba(255, 255, 255, 0.25);
+    border: none;
+    color: #ffffff;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+    margin: 0 15px;
+}
+
+.partners__arrow:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.partners__cta {
+    margin-top: 55px;
+}
+
+.partners__cta p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.partners__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #29D3D1;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    padding: 18px 50px;
+    border-radius: 10px;
+    transition: background-color .2s ease;
+}
+
+.partners__btn:hover {
+    background-color: #EB645A;
+}
+
+
+
+
+@media (max-width: 1100px) {
+    .stats__content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .stats__phones {
+        min-width: 0;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .partners__band {
+        padding: 30px 20px;
+    }
+
+    .partners__list {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 640px) {
+    .stats__phones {
+        height: 420px;
+    }
+
+    .stats__phone--ios {
+        width: 190px;
+        height: 380px;
+    }
+
+    .stats__phone--android {
+        width: 240px;
+        height: 350px;
+    }
+
+    .footer__content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+.brand-carousel {
+    background-color: #EB645A;
+    padding: 40px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.brand-carousel__track {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0 auto;
+    padding: 0 60px;
+    position: relative;
+}
+
+/* Контейнер-«коробка» для каждого логотипа (задает им равные пропорции) */
+.brand-carousel__item {
+    flex: 0 0 auto;
+    width: 140px;
+    /* Одинаковая ширина для всех брендов */
+    height: 50px;
+    /* Одинаковая высота для всех брендов */
+    padding: 0 15px;
+    box-sizing: border-box;
+
+    /* Центрируем картинку внутри этой «коробки» */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.brand-carousel__img {
+    max-width: 80%;
+    max-height: 80%;
+    width: auto;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.4;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.brand-carousel__item:hover .brand-carousel__img {
+    opacity: 1;
+    transform: scale(1.08);
+}
+
+
+.brand-carousel__arrow {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: none;
+    color: #ffffff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    opacity: 0.6;
+    transition: opacity 0.3s, background-color 0.3s;
+}
+
+
+.brand-carousel__arrow:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+
+.brand-carousel__arrow_prev {
+    left: 20px;
+}
+
+
+.brand-carousel__arrow_next {
+    right: 20px;
+}
+
+
+/* =========================================================
+   Footer
+   ========================================================= */
+
+.footer {
+    position: relative;
+    background-image: linear-gradient(rgba(10, 8, 6, 0.65), rgba(10, 8, 6, 0.65)), url('images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 30px 15px;
+    color: #ffffff;
+}
+
+.footer__content {
+    max-width: 1285px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer__copy p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer__links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer__links a:not(:last-child) {
+    margin-right: 25px;
+}
+
+.footer__links a {
+    color: #ffffff;
+    font-size: 12px;
+    text-decoration: underline;
+    opacity: .85;
+}
+
+.footer__links a:hover {
+    opacity: 1;
+}
+
+.footer__contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 22px;
+    padding: 10px 22px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    transition: background-color .2s ease, color .2s ease;
+}
+
+.footer__contact:hover {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
